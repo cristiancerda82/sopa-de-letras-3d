@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <rect width="600" height="600" fill="#f2efe8"/>
+  <rect x="0" y="540" width="600" height="60" rx="0" fill="#d9d3c4"/>
+  <rect x="60" y="380" width="480" height="40" rx="8" fill="#a0703c"/><rect x="90" y="420" width="30" height="120" rx="0" fill="#a0703c"/><rect x="480" y="420" width="30" height="120" rx="0" fill="#a0703c"/>
+  <circle cx="300" cy="330" r="46" fill="#9aa3ad"/><rect x="266" y="290" width="16" height="30" rx="8" fill="#9aa3ad"/><rect x="284" y="290" width="16" height="30" rx="8" fill="#9aa3ad"/><rect x="302" y="290" width="16" height="30" rx="8" fill="#9aa3ad"/><rect x="320" y="290" width="16" height="30" rx="8" fill="#9aa3ad"/><rect x="278" y="190" width="44" height="120" rx="18" fill="#9aa3ad"/>
+  <path d="M220,350 Q200,330 210,300" fill="none" stroke="#6c7580" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M380,350 Q400,330 390,300" fill="none" stroke="#6c7580" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <polygon points="140.0,126.0 143.7,134.9 153.3,135.7 146.0,141.9 148.2,151.3 140.0,146.3 131.8,151.3 134.0,141.9 126.7,135.7 136.3,134.9" fill="#f4c430"/>
+  <polygon points="460.0,126.0 463.7,134.9 473.3,135.7 466.0,141.9 468.2,151.3 460.0,146.3 451.8,151.3 454.0,141.9 446.7,135.7 456.3,134.9" fill="#f4c430"/>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <rect width="600" height="600" fill="#f2efe8"/>
+  <rect x="0" y="520" width="600" height="80" rx="0" fill="#d9d3c4"/>
+  <g transform="translate(300,520)"><line x1="-16" y1="-50" x2="-22" y2="0" stroke="#9aa3ad" stroke-width="22" stroke-linecap="round"/><line x1="16" y1="-50" x2="22" y2="0" stroke="#9aa3ad" stroke-width="22" stroke-linecap="round"/><path d="M-34,-150 L-70,-80" fill="none" stroke="#9aa3ad" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/><path d="M34,-150 L70,-80" fill="none" stroke="#9aa3ad" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/><rect x="-42" y="-168" width="84" height="124" rx="26" fill="#6aa84f"/><rect x="-12" y="-186" width="24" height="22" rx="0" fill="#9aa3ad"/><g transform="translate(0,-222)"><circle cx="0" cy="0" r="40" fill="#9aa3ad"/><circle cx="-14" cy="-4" r="4.5" fill="#6c7580"/><circle cx="14" cy="-4" r="4.5" fill="#6c7580"/><path d="M-12,22 Q0,12 12,22" fill="none" stroke="#6c7580" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+  <g transform="translate(80,240) rotate(10)"><rect x="-120" y="-14" width="70" height="28" rx="12" fill="#9aa3ad"/><rect x="-70" y="-30" width="56" height="56" rx="18" fill="#9aa3ad"/><rect x="-24" y="-26" width="70" height="18" rx="9" fill="#9aa3ad"/></g>
+  <g transform="translate(520,240) rotate(170)"><rect x="-120" y="-14" width="70" height="28" rx="12" fill="#9aa3ad"/><rect x="-70" y="-30" width="56" height="56" rx="18" fill="#9aa3ad"/><rect x="-24" y="-26" width="70" height="18" rx="9" fill="#9aa3ad"/></g>
+  <g transform="translate(90,380) rotate(-10)"><rect x="-120" y="-14" width="70" height="28" rx="12" fill="#9aa3ad"/><rect x="-70" y="-30" width="56" height="56" rx="18" fill="#9aa3ad"/><rect x="-24" y="-26" width="70" height="18" rx="9" fill="#9aa3ad"/></g>
+  <g transform="translate(510,380) rotate(190)"><rect x="-120" y="-14" width="70" height="28" rx="12" fill="#9aa3ad"/><rect x="-70" y="-30" width="56" height="56" rx="18" fill="#9aa3ad"/><rect x="-24" y="-26" width="70" height="18" rx="9" fill="#9aa3ad"/></g>
+  <path d="M260,500 L290,470 L300,505 Z" fill="#4a90c2"/>
+  <path d="M320,505 L350,478 L352,510 Z" fill="#4a90c2"/>
+</svg>

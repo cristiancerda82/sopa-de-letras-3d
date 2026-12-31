@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <rect width="600" height="600" fill="#f2efe8"/>
+  <rect x="0" y="0" width="600" height="600" rx="0" fill="#cfe6f7"/>
+  <path d="M0,400 Q25,380 50,400 Q75,420 100,400 Q125,380 150,400 Q175,420 200,400 Q225,380 250,400 Q275,420 300,400 Q325,380 350,400 Q375,420 400,400 Q425,380 450,400 Q475,420 500,400 Q525,380 550,400 Q575,420 600,400 L600,600 L0,600 Z" fill="#4a90c2"/>
+  <path d="M0,300 Q300,120 600,300 L600,330 Q300,160 0,330 Z" fill="#a0703c"/><rect x="90" y="186.0" width="12" height="60" rx="0" fill="#a0703c"/><rect x="170" y="218.0" width="12" height="60" rx="0" fill="#a0703c"/><rect x="250" y="250.0" width="12" height="60" rx="0" fill="#a0703c"/><rect x="330" y="258.0" width="12" height="60" rx="0" fill="#a0703c"/><rect x="410" y="226.0" width="12" height="60" rx="0" fill="#a0703c"/><rect x="490" y="194.0" width="12" height="60" rx="0" fill="#a0703c"/>
+  <path d="M360,450 L460,450 L440,480 L380,480 Z" fill="#ffffff"/><path d="M410,400 L410,450 L370,450 Z" fill="#ffffff"/>
+</svg>

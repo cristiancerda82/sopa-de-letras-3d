@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs><clipPath id="tronco"><path d="M246,176 Q300,166 354,176 Q368,182 368,200 L362,350 Q360,368 342,368 L258,368 Q240,368 238,350 L232,200 Q232,182 246,176 Z"/></clipPath></defs>
+  <rect width="600" height="600" fill="#f2efe8"/>
+  <line x1="276" y1="352" x2="262" y2="548" stroke="#9aa3ad" stroke-width="46" stroke-linecap="round"/><line x1="324" y1="352" x2="338" y2="548" stroke="#b9611a" stroke-width="54" stroke-linecap="round"/><line x1="324" y1="352" x2="338" y2="548" stroke="#f08a24" stroke-width="46" stroke-linecap="round"/>
+  <line x1="240" y1="196" x2="196" y2="356" stroke="#9aa3ad" stroke-width="34" stroke-linecap="round"/><line x1="360" y1="196" x2="404" y2="356" stroke="#9aa3ad" stroke-width="34" stroke-linecap="round"/>
+  <rect x="285" y="150" width="30" height="30" fill="#9aa3ad"/>
+  <path d="M246,176 Q300,166 354,176 Q368,182 368,200 L362,350 Q360,368 342,368 L258,368 Q240,368 238,350 L232,200 Q232,182 246,176 Z" fill="#9aa3ad"/>
+  <circle cx="300" cy="112" r="48" fill="#9aa3ad"/>
+       <path d="M246,156 Q232,62 300,52 Q368,62 354,156 Q350,166 342,160 Q348,110 334,92 Q318,104 300,94 Q282,106 266,92 Q252,110 258,160 Q250,166 246,156 Z" fill="#6c7580"/>
+       <circle cx="283" cy="118" r="4.5" fill="#6c7580"/><circle cx="317" cy="118" r="4.5" fill="#6c7580"/>
+       <path d="M286,136 Q300,146 314,136" fill="none" stroke="#6c7580" stroke-width="4" stroke-linecap="round"/>
+</svg>

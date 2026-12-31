@@ -1,0 +1,1 @@
+import{f as r,g as t}from"./chunk-X4IEVFFE.js";try{let{iniciar:o}=await import("./app-B4FCUPKC.js");o()}catch(o){console.error(o);let a=document.getElementById("aviso"),e=t(navigator.languages??[navigator.language]);a.textContent=r(e,"errorCarga"),a.hidden=!1}

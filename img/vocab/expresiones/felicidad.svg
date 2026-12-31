@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <rect width="600" height="600" fill="#f2efe8"/>
+  <rect x="0" y="0" width="600" height="600" rx="0" fill="#cfe6f7"/>
+  <g transform="translate(300,470) scale(1.9)"><path d="M-90,30 Q-110,30 -110,8 Q-110,-16 -84,-18 Q-80,-52 -44,-54 Q-22,-82 14,-70 Q44,-90 66,-56 Q104,-56 104,-20 Q122,-8 112,18 Q106,30 90,30 Z" fill="#ffffff"/></g>
+  <polygon points="120.0,94.0 124.2,104.2 135.2,105.1 126.8,112.2 129.4,122.9 120.0,117.2 110.6,122.9 113.2,112.2 104.8,105.1 115.8,104.2" fill="#f4c430"/>
+  <polygon points="480.0,70.0 485.3,82.7 499.0,83.8 488.6,92.8 491.8,106.2 480.0,99.0 468.2,106.2 471.4,92.8 461.0,83.8 474.7,82.7" fill="#f4c430"/>
+  <polygon points="520.0,218.0 523.2,225.6 531.4,226.3 525.1,231.7 527.1,239.7 520.0,235.4 512.9,239.7 514.9,231.7 508.6,226.3 516.8,225.6" fill="#f4c430"/>
+  <polygon points="90.0,250.0 92.6,256.4 99.5,256.9 94.3,261.4 95.9,268.1 90.0,264.5 84.1,268.1 85.7,261.4 80.5,256.9 87.4,256.4" fill="#f4c430"/>
+  <g transform="translate(300,400) scale(0.95)"><path d="M-14,-50 L-34,-26 L-24,-6" fill="none" stroke="#9aa3ad" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/><path d="M14,-50 L34,-26 L24,-6" fill="none" stroke="#9aa3ad" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/><path d="M-34,-150 L-100,-270" fill="none" stroke="#9aa3ad" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/><path d="M34,-150 L100,-270" fill="none" stroke="#9aa3ad" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/><rect x="-42" y="-168" width="84" height="124" rx="26" fill="#f08a24"/><rect x="-12" y="-186" width="24" height="22" rx="0" fill="#9aa3ad"/><g transform="translate(0,-222)"><circle cx="0" cy="0" r="40" fill="#9aa3ad"/><circle cx="-14" cy="-4" r="4.5" fill="#6c7580"/><circle cx="14" cy="-4" r="4.5" fill="#6c7580"/><path d="M-16,12 Q0,34 16,12 Z" fill="#6c7580"/></g></g>
+  <g transform="translate(160,200) scale(0.4)"><path d="M0,30 C-60,-10 -30,-60 0,-28 C30,-60 60,-10 0,30 Z" fill="#d9534f"/></g>
+  <g transform="translate(450,170) scale(0.45)"><path d="M0,30 C-60,-10 -30,-60 0,-28 C30,-60 60,-10 0,30 Z" fill="#d9534f"/></g>
+</svg>

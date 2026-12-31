@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <rect width="600" height="600" fill="#f2efe8"/>
+  <rect x="0" y="0" width="600" height="600" rx="0" fill="#cfe6f7"/>
+  <line x1="532.0" y1="120.0" x2="554.0" y2="120.0" stroke="#f4c430" stroke-width="10" stroke-linecap="round"/><line x1="513.840620433566" y1="163.84062043356596" x2="529.39696961967" y2="179.39696961967" stroke="#f4c430" stroke-width="10" stroke-linecap="round"/><line x1="470.0" y1="182.0" x2="470.0" y2="204.0" stroke="#f4c430" stroke-width="10" stroke-linecap="round"/><line x1="426.15937956643404" y1="163.84062043356596" x2="410.60303038033" y2="179.39696961967" stroke="#f4c430" stroke-width="10" stroke-linecap="round"/><line x1="408.0" y1="120.00000000000001" x2="386.0" y2="120.00000000000001" stroke="#f4c430" stroke-width="10" stroke-linecap="round"/><line x1="426.15937956643404" y1="76.15937956643405" x2="410.60303038033" y2="60.60303038033001" stroke="#f4c430" stroke-width="10" stroke-linecap="round"/><line x1="470.0" y1="58.0" x2="470.0" y2="36.0" stroke="#f4c430" stroke-width="10" stroke-linecap="round"/><line x1="513.840620433566" y1="76.15937956643404" x2="529.39696961967" y2="60.60303038033" stroke="#f4c430" stroke-width="10" stroke-linecap="round"/><circle cx="470" cy="120" r="48" fill="#f4c430"/>
+  <rect x="0" y="330" width="600" height="270" rx="0" fill="#bfe0a8"/>
+  <path d="M220,600 L270,330 L330,330 L380,600 Z" fill="#d9d3c4"/>
+  <path d="M250,500 Q250,440 300,436 Q350,440 352,480 L360,540 Q300,560 250,540 Z" fill="#f08a24"/>
+  <polygon points="200.0,436.0 203.7,444.9 213.3,445.7 206.0,451.9 208.2,461.3 200.0,456.3 191.8,461.3 194.0,451.9 186.7,445.7 196.3,444.9" fill="#f4c430"/>
+  <polygon points="410.0,426.0 413.7,434.9 423.3,435.7 416.0,441.9 418.2,451.3 410.0,446.3 401.8,451.3 404.0,441.9 396.7,435.7 406.3,434.9" fill="#f4c430"/>
+  <polygon points="300.0,370.0 302.6,376.4 309.5,376.9 304.3,381.4 305.9,388.1 300.0,384.5 294.1,388.1 295.7,381.4 290.5,376.9 297.4,376.4" fill="#f4c430"/>
+</svg>

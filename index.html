@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Sopa de letras 3D</title>
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="description" content="Sopa de letras sobre un cubo 3D para aprender vocabulario en español, inglés y portugués.">
+  <link rel="stylesheet" href="styles.css">
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <main id="juego" hidden>
+    <header id="hud">
+      <button id="boton-menu" type="button" class="boton-secundario"></button>
+      <span class="hud-centro">
+        <span id="contador" aria-live="polite"></span>
+        <span id="reloj" hidden></span>
+      </span>
+      <span class="hud-derecha">
+        <button id="boton-sonido" type="button" class="boton-icono" aria-pressed="true" hidden>🔊</button>
+        <button id="boton-tema" type="button" class="boton-icono boton-tema"></button>
+        <button id="boton-ayuda" type="button" class="boton-icono" aria-label="?">?</button>
+      </span>
+    </header>
+    <div id="escena"></div>
+    <div id="vista-controles">
+      <div class="vista-zoom" role="group">
+        <button type="button" data-zoom="mas">+</button>
+        <button type="button" data-vista="INICIO">⌂</button>
+        <button type="button" data-zoom="menos">−</button>
+      </div>
+      <div class="vista-brujula" role="group">
+        <div class="vista-rosa">
+          <button type="button" data-vista="NOROESTE"></button>
+          <button type="button" data-vista="NORTE"></button>
+          <button type="button" data-vista="NORESTE"></button>
+          <button type="button" data-vista="OESTE"></button>
+          <button type="button" data-vista="ARRIBA" class="vista-vertical">▲</button>
+          <button type="button" data-vista="ESTE"></button>
+          <button type="button" data-vista="SUROESTE"></button>
+          <button type="button" data-vista="SUR"></button>
+          <button type="button" data-vista="SURESTE"></button>
+        </div>
+        <button type="button" data-vista="ABAJO" class="vista-vertical vista-abajo">▼</button>
+      </div>
+    </div>
+    <aside id="panel">
+      <p id="ayuda-gestos" hidden></p>
+      <ul id="lista"></ul>
+    </aside>
+  </main>
+  <section id="menu" class="capa" hidden></section>
+  <section id="foto" class="capa capa-oscura" hidden></section>
+  <section id="resumen" class="capa capa-oscura" hidden></section>
+  <section id="dialogo" class="capa capa-oscura" hidden></section>
+  <div id="aviso" role="alert" hidden></div>
+  <noscript>Este juego necesita JavaScript. · This game needs JavaScript. · Este jogo precisa de JavaScript.</noscript>
+  <script type="module" src="js/main-SQD4R6IB.js"></script>
+</body>
+</html>
